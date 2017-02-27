@@ -3,5 +3,5 @@ Toss a Word (TaW) is simple web aplication, reveals if the recent tweets are mos
 
 The goal of this **Wiki** is to accomodate content for the project requirements and the project plan.
 
-* Requirements
+* [Requirements](https://github.com/kahyabatuhan/swe-573/wiki/Requirements)
 * Project Plan
