@@ -1,4 +1,4 @@
-## # **Milestone 0 Ptoject structure & Database setup (February 12)**
+Milestone 0 Ptoject structure & Database setup (February 12)
 * Project is based on [Try Django 1.8 Tutorial](https://www.youtube.com/watch?v=KsLHt3D_jsE&list=PLEsfXFp6DpzRcd-q4vR5qAgOZUuz8041S)
 * Virtual environment ready
 * Text editor is Sublime Text
@@ -6,11 +6,11 @@
 * Instead of default sqlite, MySql installed and setup (but no benefit, later changed to sqlite in production)
 * Bootstap templates makes front-end shine easily
 
-**## Milestone 1 User registration (April 25)**
+Milestone 1 User registration (April 25)
 * registration is handled by django.registration
 * html blocks and templates prevents code repetition and provide readability
  
-**## Milestone 2 Serve static files from Amazon S3 (May 11)**
+Milestone 2 Serve static files from Amazon S3 (May 11)
 * Do not expose secret keys. (if upload to github, Amazon realizes it and sends warning)
 * Tried reading secrets from another settings file, it is working but better alternative is to use environment variables 
 * Now that images, css even javascripts loaded from amazon servers
