@@ -28,4 +28,4 @@
 ## Milestone 4 (May 19)
 * **Toss a Word**
 * Twitter score calculation (total scores of words in each tweet) integrated to application.
-* You can find word-score pairs in [afinn](http://www2.imm.dtu.dk/pubdb/views/publication_details.php?id=6010) list
+* You can find word-score pairs in [AFINN](http://www2.imm.dtu.dk/pubdb/views/publication_details.php?id=6010) list
