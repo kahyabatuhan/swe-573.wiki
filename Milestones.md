@@ -1,4 +1,4 @@
-Milestone 0 Ptoject structure & Database setup (February 12)
+## Milestone 0 Ptoject structure & Database setup (February 12)
 * Project is based on [Try Django 1.8 Tutorial](https://www.youtube.com/watch?v=KsLHt3D_jsE&list=PLEsfXFp6DpzRcd-q4vR5qAgOZUuz8041S)
 * Virtual environment ready
 * Text editor is Sublime Text
